@@ -177,6 +177,24 @@ This stage provided statistical evidence that was later combined with SQL findin
 
 ## 📈 Power BI Dashboard
 
+## 📊 Dashboard Preview
+
+### Executive Overview
+
+![Executive Overview](PowerBI/Screenshots/01_executive_overview.png)
+
+### Financial Performance
+
+![Financial Performance](PowerBI/Screenshots/02_financial_performance.png)
+
+### Industry & Audience
+
+![Industry and Audience](PowerBI/Screenshots/03_industry_audience.png)
+
+### ROI & Outliers
+
+![ROI and Outliers](PowerBI/Screenshots/04_roi_outliers.png)
+
 The final dashboard translates the analysis into four business-focused pages.
 
 ### 1. Executive Overview
